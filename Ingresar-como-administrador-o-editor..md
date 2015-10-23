@@ -2,6 +2,6 @@ Esta es la interfaces inicial donde se pueden logear como usuario y acceder al s
 
 ![Loging](http://s20.postimg.org/ljv3uha7h/001.png)
 
-<br><h1>Menú Principal</h1>
+<h3>Menú Principal</h3>
 
 ![Menú](http://s20.postimg.org/of871ce7h/002.png)
